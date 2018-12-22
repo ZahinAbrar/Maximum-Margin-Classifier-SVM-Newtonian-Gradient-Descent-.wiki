@@ -1,0 +1,2 @@
+Welcome to the Maximum-Margin-Classifier-SVM-Newtonian-Gradient-Descent- wiki!
+In this project, I tried to develop a binary classifier with SVM. This binary SVM classifier has been developed by applying Newtonian Descent and Back Tracking Line Search.
